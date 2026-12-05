@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AER 01 — Listening, refined.</title>
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="./vendor/gsap.min.js"></script>
+  <script defer src="./vendor/ScrollTrigger.min.js"></script>
+  <script defer src="./vendor/three-browser.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="navigation">
+    <a href="#start" class="mark" aria-label="AER ホーム">A<span>E</span>R<span class="dot">.</span></a>
+    <nav aria-label="ページ内ナビゲーション">
+      <a href="#material">素材</a>
+      <a href="#form">フォルム</a>
+    </nav>
+  </header>
+  <main id="start">
+    <section class="hero" aria-labelledby="product">
+      <div class="stage">
+        <div class="haze"></div>
+        <div class="orbit orbit-outer"></div>
+        <div class="orbit orbit-inner"></div>
+        <div class="product-image" aria-hidden="true">
+          <img class="fallback" src="../assets/aer-01.png" alt="">
+          <canvas id="product-view"></canvas>
+        </div>
+        <div class="intro">
+          <p class="eyebrow">WIRELESS HEADPHONES</p>
+          <h1 id="product">AER<span> 01</span></h1>
+          <p class="tagline">音に、輪郭を。</p>
+          <a class="cta" href="#material">デザインを見る <i aria-hidden="true">↘</i></a>
+        </div>
+        <div class="index" aria-hidden="true">01 <span></span> 02</div>
+      </div>
+    </section>
+    <section id="material" class="details">
+      <div class="material-photo"></div>
+      <div class="details-copy">
+        <p class="eyebrow">MATERIAL</p>
+        <h2>光を受ける、<br>グラファイト。</h2>
+        <p>削り出しのカップと、光の当たり方で表情が変わる金属のヘッドバンド。</p>
+      </div>
+    </section>
+    <section id="form" class="finish">
+      <img src="../assets/aer-01.png" alt="AER 01のヘッドホン">
+      <div>
+        <p class="eyebrow">FORM</p>
+        <h2>静けさをまとう。</h2>
+        <a class="cta" href="#start">先頭に戻る <i aria-hidden="true">↗</i></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
