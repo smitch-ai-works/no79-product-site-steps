@@ -1,4 +1,4 @@
-.author-field {
+/*text-large-v1*/.author-field {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   align-items: center;
@@ -39,7 +39,7 @@
   display: block;
   margin: 0 0 0.45rem;
   color: var(--ink, inherit);
-  font-size: clamp(1.24rem, 2.2vw, 1.65rem);
+  font-size: clamp(20.48px,2.52vw,30.4px);
   font-weight: 750;
   line-height: 1.45;
   letter-spacing: -0.015em;
@@ -83,7 +83,7 @@
   background: #192822;
   color: #fff;
   font: inherit;
-  font-size: 0.88rem;
+  font-size: 1.1rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -99,7 +99,7 @@
 
 .author-take .author-credit {
   margin-top: 0.45rem;
-  font-size: 0.84rem;
+  font-size: 1.06rem;
 }
 
 .author-apply {
@@ -124,7 +124,7 @@
   gap: 0.35rem;
   margin: 0.55rem 0 0;
   padding-inline-start: 1.3rem;
-  font-size: 0.94rem;
+  font-size: 1.16rem;
   line-height: 1.6;
 }
 
